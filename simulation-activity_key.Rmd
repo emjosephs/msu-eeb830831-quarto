@@ -142,7 +142,7 @@ df3$fruitno = b0+ b1*df2$dtf+ b2*df2$crosstype + rnorm(300,0,3) # simulate fruit
 3.  Run the above code and run a linear model to investigate the effects
     of days to flowering and cross type (and their interaction) on fruit
     number. Report the coefficients and p values and make a figure
-    showing how both explanatory variables affect p values.
+    showing how both explanatory variables affect fruit number.
 
 4.  (Bonus) Emily's code is missing two key things. First, there is no
     relationship between cross type and date of flowering but we know
