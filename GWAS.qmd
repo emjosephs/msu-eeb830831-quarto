@@ -69,7 +69,7 @@ To avoid this problem, many GWAS studies that use samples from across a range wi
 
 @fig-ricegwas shows examples of a GWAS conducted for plant height in rice with, and without, a kinship matrix included as a random effect. Without a kinship matrix, there are many loci across the genome that are associated with height but adding a kinship matrix reduces the number of significant associations.
 
-![A reproduction of Figure 3D from Zhao et al. 2011 showing a GWAS done with a standard general linear model (bottom) and a mixed model including a relatedness matrix as a random effect (bottom) https://doi.org/10.1038/ncomms1467 ](figs/ricegwas.png){#fig-ricegwas fig-alt="Two manhattan plots. They look relatively similar but the top one has negative log p values that max out around 6, while the bottom one has lots of negative log p values in the 10-30 range" fig-align="center" width=70%}
+![A reproduction of Figure 3D from Zhao et al. 2011 showing a GWAS done with a standard general linear model (bottom) and a mixed model including a relatedness matrix as a random effect (top) https://doi.org/10.1038/ncomms1467 ](figs/ricegwas.png){#fig-ricegwas fig-alt="Two manhattan plots. They look relatively similar but the top one has negative log p values that max out around 6, while the bottom one has lots of negative log p values in the 10-30 range" fig-align="center" width=70%}
 
 ## Conducting a GWAS in R
 
