@@ -181,3 +181,14 @@ hist(model8$residuals)
 # or just point out the residuals are pretty normal so you don't need to transform
 ```
 
+
+```{r, eval=F, echo=F}
+##playing with hsieh et al. data
+mydata <- read.csv('data/chap18q15ExploitedLarvalFish.csv')
+
+mymodel1 <- lm(cv~age*exploited, data=mydata)
+
+library(car)
+Anova(mymodel1)
+
+```
